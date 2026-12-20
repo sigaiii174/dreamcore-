@@ -1,0 +1,15 @@
+{
+  "name": "stillhour",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "license": "ISC",
+  "scripts": {
+    "build": "node build.cjs",
+    "package": "bash package.sh"
+  },
+  "dependencies": {
+    "three": "0.180.0",
+    "esbuild": "0.28.2"
+  }
+}
